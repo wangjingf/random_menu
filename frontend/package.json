@@ -1,0 +1,23 @@
+{
+  "name": "random-menu-frontend",
+  "version": "1.0.0",
+  "description": "Random Menu Frontend with Vue.js",
+  "main": "src/main.js",
+  "scripts": {
+    "serve": "vue-cli-service serve --port 12000 --host 0.0.0.0",
+    "build": "vue-cli-service build",
+    "lint": "vue-cli-service lint"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "vue-router": "^4.2.4",
+    "axios": "^1.5.0"
+  },
+  "devDependencies": {
+    "@vue/cli-service": "^5.0.8",
+    "@vue/compiler-sfc": "^3.3.4"
+  },
+  "keywords": ["vue", "random-menu"],
+  "author": "",
+  "license": "ISC"
+}
